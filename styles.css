@@ -26,3 +26,6 @@ button {
   text-decoration: line-through;
   color: gray;
 }
+button:hover {
+  background-color: #e5e5e5;
+}
